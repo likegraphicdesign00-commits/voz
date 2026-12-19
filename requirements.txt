@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+TTS>=0.22.0
+torch>=2.1.0,<2.4.0
+torchaudio>=2.1.0,<2.4.0
+pyinstaller>=6.6.0
