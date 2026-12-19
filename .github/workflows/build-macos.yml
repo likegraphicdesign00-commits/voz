@@ -23,6 +23,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
+          pip install --only-binary=:all: llvmlite==0.41.1 numba==0.58.1
           pip install -r requirements.txt
 
       - name: Build .app with PyInstaller
